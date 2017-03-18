@@ -1,0 +1,1 @@
+See UML Class Diagram in main repository
