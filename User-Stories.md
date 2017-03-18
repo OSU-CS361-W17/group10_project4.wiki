@@ -29,3 +29,19 @@
 *      Confirm hard mode CPU fires in tighter groupings (nearer to intended target)
 *      Ensure hard mode CPU cycles to a new target when previous target destroyed
 *      Ensure hard mode CPU fires randomly when not firing on an active target
+
+# Third User Story - Player Additional Turns - Max
+***
+
+**Card:** As a player, I want to be able to take another turn if I successfully hit a computer's ship.
+
+**Conversation:**
+*      Continues until game ends or the player misses
+*      Game continues on after player misses as normal
+
+**Confirmation:**
+
+*      Confirm if player hits, CPU does not go
+*      Confirm if player hits, they get to fire again
+*      Confirm if player misses, the CPU gets to go
+*      Confirm if player misses, the player does not get to go until after the CPU does
