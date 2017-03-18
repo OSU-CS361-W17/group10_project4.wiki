@@ -1,1 +1,1 @@
-See UML Class Diagram in main repository
+See UML Class Diagram in main repository.
